@@ -70,6 +70,60 @@
     background: #dee2e6;
     position: absolute;
   }
+
+.card {
+  /* Visuals */
+  background: linear-gradient(145deg, #ffffff 0%, #fff0f5 100%);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 182, 193, 0.4);
+
+  box-shadow:
+    0 20px 40px rgba(255, 105, 135, 0.25),
+    0 8px 16px rgba(0, 0, 0, 0.12);
+
+  /* Layout & responsiveness */
+  width: 90%;
+  max-width: 420px;   /* ideal for most screens */
+  padding: 32px 28px;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+/* 📱 Small phones */
+@media (max-width: 360px) {
+  .card {
+    padding: 26px 22px;
+    border-radius: 20px;
+  }
+}
+
+/* 📱 Phones (most common) */
+@media (min-width: 361px) and (max-width: 480px) {
+  .card {
+    padding: 30px 26px;
+  }
+}
+
+/* 📱➡️📱 Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .card {
+    max-width: 500px;
+    padding: 36px 34px;
+  }
+}
+
+/* 💻 Laptops & desktops */
+@media (min-width: 769px) {
+  .card {
+    max-width: 520px;
+    padding: 40px 50px;
+  }
+}
+
+
 </style>
 
 
+<div class="card">
+ 
+</div>
